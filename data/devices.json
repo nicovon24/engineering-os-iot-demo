@@ -1,0 +1,5 @@
+[
+  {"id": "device-001", "name": "Boiler room sensor"},
+  {"id": "device-002", "name": "Cold storage sensor"},
+  {"id": "device-003", "name": "Roof gateway"}
+]

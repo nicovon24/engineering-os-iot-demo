@@ -1,0 +1,4 @@
+[
+  {"id": "alarm-001", "device_id": "device-001", "type": "high-temperature", "severity": "critical", "started_at": "2026-12-01T10:00:00Z", "resolved_at": null},
+  {"id": "alarm-002", "device_id": "device-002", "type": "low-temperature", "severity": "warning", "started_at": "2026-12-01T10:05:00Z", "resolved_at": "2026-12-01T10:15:00Z"}
+]
