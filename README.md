@@ -12,6 +12,14 @@ python -m unittest discover -s tests -v
 openspec validate seed-iot-demo --strict
 ```
 
-The baseline lists devices. `data/alarms.json` contains an active and a resolved alarm, but the app does not yet show active alarms. Ticket `KAN-1` will add that behavior, making its implementation diff and tests inspectable.
+The baseline lists devices. Ticket `KAN-1` adds an active-alarm view using the synthetic snapshot in `data/alarms.json`.
+
+## Active alarms
+
+```sh
+python -m iot_demo active-alarms
+```
+
+The command prints one row per unresolved alarm with alarm ID, device name, alarm type, severity, and start time. Resolved alarms are omitted. Inconsistent active alarm data produces a nonzero exit and a clear error.
 
 Design revisions for a ticket live on a `design/<ticket-key>` branch under `designs/`. A Jira comment from the authorized account must approve the exact commit before the workflow can apply code changes. No real Jira integration or approval is claimed by this repository alone.
