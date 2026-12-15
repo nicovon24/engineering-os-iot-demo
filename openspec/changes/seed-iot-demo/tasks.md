@@ -7,5 +7,5 @@
 
 ## 2. Reproducibility
 
-- [x] 2.1 Document commands and planned IOT-101 boundary; verify documented command runs.
+- [x] 2.1 Document commands and planned KAN-1 boundary; verify documented command runs.
 - [x] 2.2 Run all tests, strict OpenSpec validation, and inspect the diff before publishing.

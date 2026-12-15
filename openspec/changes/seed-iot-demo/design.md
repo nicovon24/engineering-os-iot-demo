@@ -2,7 +2,7 @@
 
 ## Context
 
-This is a new demonstration repository. The planned IOT-101 ticket will add an active-alarm view, so the baseline must expose device data without already satisfying that ticket.
+This is a new demonstration repository. The planned KAN-1 ticket will add an active-alarm view, so the baseline must expose device data without already satisfying that ticket.
 
 ## Goals / Non-Goals
 
